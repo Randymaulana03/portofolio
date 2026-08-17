@@ -9,6 +9,7 @@ const projects = [
         description:
             "A responsive village profile website built to present local information, activities, and potential in a clear digital platform.",
         tech: ["CodeIgniter 4", "PHP", "MySQL", "QGIS"],
+        link: "http://paya-baroh.page.gd/", 
     },
     {
         number: "02",
@@ -17,6 +18,7 @@ const projects = [
         description:
             "An interactive educational game designed to combine learning activities with engaging browser-based experiences.",
         tech: ["React", "Vite", "JavaScript"],
+        link: "https://game-edukasi-final.vercel.app/", 
     },
     {
         number: "03",
@@ -25,8 +27,8 @@ const projects = [
         description:
             "A browser extension in development that analyzes website characteristics to identify potential phishing threats and provide users with an early warning before interacting with suspicious pages.",
         tech: ["JavaScript", "Python", "Chrome Extension", "Machine Learning"],
+        link: "https://portofolio-nu-beryl.vercel.app/#contact", 
     },
-
 ];
 
 function Work() {
@@ -107,7 +109,9 @@ function Work() {
 
                                 {/* Link */}
                                 <a
-                                    href="#contact"
+                                    href={project.link}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
                                     className="group/link inline-flex items-center gap-2 text-sm font-medium text-text transition-colors hover:text-accent"
                                 >
                                     View Project
