@@ -31,7 +31,7 @@ const projects = [
 
 function Work() {
     return (
-        <section id="work" className="relative py-5 lg:py-30">
+        <section id="work" className="relative py-32 lg:py-40">
             <div className="mx-auto w-full max-w-7xl px-6 lg:px-10">
                 {/* Section heading */}
                 <motion.div

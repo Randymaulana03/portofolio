@@ -23,7 +23,7 @@ const approaches = [
 
 function About() {
     return (
-        <section id="about" className="relative py-5 lg:py-30">
+        <section id="about" className="relative py-32 lg:py-40">
             <div className="mx-auto w-full max-w-7xl px-6 lg:px-10">
                 {/* Heading */}
                 <motion.div

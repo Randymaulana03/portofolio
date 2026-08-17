@@ -46,7 +46,7 @@ const groups = [
 
 function Toolkit() {
     return (
-        <section id="toolkit" className="relative py-5 lg:py-30">
+        <section id="toolkit" className="relative py-32 lg:py-40">
             <div className="mx-auto w-full max-w-7xl px-6 lg:px-10">
                 {/* Heading */}
                 <motion.div

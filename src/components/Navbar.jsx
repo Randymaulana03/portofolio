@@ -15,7 +15,7 @@ function Navbar() {
     const closeMenu = () => setMenuOpen(false);
 
     return (
-        <header className="fixed inset-x-0 top-0 z-50">
+        <header className="fixed inset-x-0 top-0 z-50 bg-bg">
             <nav className="relative mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-10">
                 {/* Logo */}
                 <a
